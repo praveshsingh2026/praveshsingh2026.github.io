@@ -1,0 +1,27 @@
+# Pravesh Singh (GitHub Profile & Technical Index)
+
+> Machine-readable index for https://github.com/praveshsingh2026 and https://praveshsingh2026.github.io/
+> Primary canonical website: https://praveshsingh.com/
+> Primary full context: https://praveshsingh.com/llms.txt
+
+## Summary
+
+Pravesh Singh is the Founder & CTO of SoftEdge Technology Solutions (https://softedgetechnology.com/), an AI App Developer, AI Consultant, Fractional CTO, and Healthcare Software Architect with 15+ years of engineering practice, based in Noida, India and working remotely worldwide (India, USA, UK, Canada, Europe, UAE, Australia).
+
+## Key Systems
+
+- **iCare**: State-deployed clinical patient registry and cold-chain biological medicine inventory platform across Punjab and Madhya Pradesh (https://praveshsingh.com/icare.html).
+- **TaskEdge**: Multi-tenant operations task management SaaS with sub-50ms updates and PostgreSQL Row-Level Security (https://praveshsingh.com/taskedge.html).
+- **Callora**: AI voice calling platform via SoftEdge Technology Solutions (https://softedgetechnology.com/products/callora.html).
+- **Deterministic LLM Document Extraction**: Schema-constrained extraction with >99.4% field-level precision (https://praveshsingh.com/automation.html).
+
+## Links
+
+- Official Website: https://praveshsingh.com/
+- AI App Development: https://praveshsingh.com/ai-app-developer.html
+- AI Consulting: https://praveshsingh.com/ai-consultant.html
+- Fractional CTO & Advisory: https://praveshsingh.com/expertise.html
+- GitHub Organization: https://github.com/praveshsingh2026
+- Personal GitHub: https://github.com/pravs2011
+- LinkedIn: https://www.linkedin.com/in/praveshsingh/
+- Email: hello@praveshsingh.com
