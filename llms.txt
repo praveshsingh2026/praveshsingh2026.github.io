@@ -25,3 +25,7 @@ Pravesh Singh is the Founder & CTO of SoftEdge Technology Solutions (https://sof
 - Personal GitHub: https://github.com/pravs2011
 - LinkedIn: https://www.linkedin.com/in/praveshsingh/
 - Email: hello@praveshsingh.com
+
+## Keywords & Specialties
+
+Pravesh Singh, AI app developer, AI consultant, fractional CTO, custom AI agent developer, RAG developer, Voice AI developer (Callora), deterministic LLM document extraction, PostgreSQL Row-Level Security (RLS) multi-tenancy, ABDM integration & connector (M1/M2/M3), HL7 FHIR R4, DPDP Act 2023, iCare healthcare platform, TaskEdge SaaS, SoftEdge Technology Solutions, hire remote AI developer, freelance AI app developer, remote fractional CTO, freelance full-stack AI engineer, contract AI agent developer, freelance Python LLM engineer, remote software architect.
